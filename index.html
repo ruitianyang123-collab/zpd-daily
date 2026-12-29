@@ -113,6 +113,143 @@ footer{padding:28px 16px 48px;color:var(--mute);font-size:14px}
 <main id="feed">
 <!-- NEW-ARTICLE-HERE -->
 
+<article id="d2026-12-29" data-title="鲍莫尔成本病：没有退步，为什么越来越贵？" data-level="中级" data-summary="一个行业变贵，可能只是因为别的行业进步太快；从弦乐四重奏、电视与学费，讲到 AI 时代的增长瓶颈。">
+  <p class="date">第 2 天 · 2026 年 12 月 29 日 · 难度：中级</p>
+  <h1>鲍莫尔成本病：没有退步，为什么越来越贵？</h1>
+  <p class="lede">一个行业变贵，不一定是它做错了什么，也可能是别的行业进步太快。工资会跟着全社会一起涨，效率却涨不动的行业，只能涨价。好消息是，这种"病"恰恰是社会变富的副产品。</p>
+
+  <div class="hero">
+    <div class="fig" id="d2-fig">
+      <h3>拖动看看：只有工厂在进步，会发生什么</h3>
+      <p class="cap">假想经济：每天共 100 小时劳动，人们总是按 1:1 消费杯子和理发。理发永远 1 小时一次；工厂起初也是 1 小时一个杯子，之后效率变为 k 倍。黑线是起点。</p>
+      <div class="ctl">
+        <label for="d2-k">工厂效率倍数 k</label><input type="range" id="d2-k" min="1" max="8" step="0.5" value="4"><output id="d2-ko">4.0×</output>
+      </div>
+      <div class="bars">
+        <div class="bar"><div class="lab"><span>理发业占用的劳动时间</span><b id="d2-lv">80%</b></div><div class="track"><div class="fill" id="d2-lf" style="background:var(--red);width:80%"></div><div class="base" style="left:50%"></div></div></div>
+        <div class="bar"><div class="lab"><span>人们得到的理发次数（杯子数量相同）</span><b id="d2-qv">80</b></div><div class="track"><div class="fill" id="d2-qf" style="background:var(--blue);width:80%"></div><div class="base" style="left:50%"></div></div></div>
+      </div>
+      <p class="verdict" id="d2-vd">一次理发现在值 4 个杯子（起初是 1 个）。理发师的手艺没变，理发却贵了；同时，每个人的杯子和理发都比从前多。</p>
+    </div>
+    <div class="side">
+      <h2>核心原理</h2>
+      <p>先说两个词。<b>生产率</b>：一小时劳动能做出多少东西。<b>相对价格</b>：用一样东西去换另一样，要付出多少。例如"一次理发值几个杯子"。</p>
+      <p>只要工人可以换行业，两边的时薪就会大致拉平，于是：</p>
+      <p class="formula">服务价格 = 工厂 ÷ 服务的生产率</p>
+      <table>
+        <tr><th>工厂生产率</th><th>理发生产率</th><th>一次理发值</th></tr>
+        <tr><td>1 个/小时</td><td>1 次/小时</td><td>1 个杯子</td></tr>
+        <tr><td>2 个/小时</td><td>1 次/小时</td><td>2 个杯子</td></tr>
+        <tr><td>4 个/小时</td><td>1 次/小时</td><td>4 个杯子</td></tr>
+      </table>
+      <p>分母一动不动，价格照样上涨。原因全在分子。</p>
+    </div>
+  </div>
+
+  <div class="body">
+    <h2>一、贝多芬的四重奏，两百年没有提速</h2>
+    <p>1966 年，《时代》周刊介绍经济学家鲍莫尔与鲍文对表演艺术的研究时，举了一个例子：贝多芬第 14 号弦乐四重奏写于 1826 年，当时需要四个人演奏 40 分钟，现在还是四个人、40 分钟。<a href="#s2-1">[1]</a></p>
+    <p>按"每小时演奏多少音乐"来算，四重奏的生产率近乎零增长。可是今天的乐手不会接受 19 世纪的工资：如果乐团给得太少，他们可以去教书、写代码、做销售。乐团想留住人，就得让工资跟上其他行业，而多付的工资没有效率提升来抵消，只能变成更贵的票或更多的捐款。</p>
+    <p>鲍莫尔 1967 年把这个观察写成一个两部门模型：一个部门的生产率持续增长，另一个基本停滞。<a href="#s2-2">[2]</a> 后人把停滞部门不断变贵的现象叫作"成本病"。</p>
+    <div class="ask"><b>反问：</b>假如理发师的工资四十年不涨，而其他行业的工资翻了两番，还会有年轻人愿意学理发吗？所以，理发涨价究竟是在"多赚钱"，还是在"留住人"？</div>
+
+    <h2>二、关键一步：成本是"放弃了什么"</h2>
+    <p>这里用到一个概念：<b>机会成本</b>，也就是为了做一件事而放弃的最好选择。周六下午你去看电影，真正的代价除了票价，还有这几个小时本来能做的事。</p>
+    <p>理发师花一小时理发，社会就少了这一小时能造出的杯子。工厂落后时，少的是 1 个；工厂先进后，少的是 4 个。理发这件事本身没变，<b>它的机会成本却被别人的进步抬高了</b>。</p>
+
+    <h2>三、三个案例</h2>
+    <h4>电视与大学学费：一张价格表的两端</h4>
+    <p>Our World in Data 根据美国劳工统计局数据整理：1997 年以来，美国电视价格下降了 98%，大学学费涨到原来的三倍多。<a href="#s2-3">[3]</a> 电视由高度自动化的工厂生产，教学则大量依赖老师的时间，方向与模型一致。</p>
+    <p style="font-size:15px;color:var(--mute)">读这个数字要小心：官方指数会对产品质量的提升做调整，更好的电视会被算作"降价"，所以它不等于商店里标价跌了 98%。<a href="#s2-4">[4]</a></p>
+
+    <h4>美国各行业半个世纪的数据</h4>
+    <p>个别行业可能是巧合，诺德豪斯因此检查了 1948–2001 年的美国行业数据。他发现技术停滞的行业，相对价格明显上升，相对实际产出下降；停滞行业的比重上升，也倾向于拖慢整体生产率增长。<a href="#s2-5">[5]</a></p>
+
+    <h4>AI：决定增长上限的，是最难加速的那一环</h4>
+    <p>阿吉翁与两位琼斯（Aghion、B. Jones、C. Jones）把鲍莫尔的想法用在 AI 上，认为限制增长的可能不是我们擅长的事，而是：<a href="#s2-6">[6]</a></p>
+    <blockquote>what is essential and yet hard to improve</blockquote>
+    <p>（那些必不可少、却难以改进的东西。）用上面的假想经济可以看得很清楚。起初 100 小时能得到 50 个杯子和 50 次理发。就算工厂效率变成无穷大，杯子不再占用任何时间，100 小时也最多理发 100 次：</p>
+    <div class="steps" aria-label="工厂效率提高时，1:1 消费的套数">
+      <div class="step"><span>k=1：50 套</span><div class="w" style="width:50%"></div></div>
+      <div class="step"><span>k=4：80 套</span><div class="w" style="width:80%"></div></div>
+      <div class="step"><span>k=∞：100 套</span><div class="w r" style="width:100%"></div></div>
+    </div>
+    <p>一半的经济获得无限加速，总成果只翻了一倍。剩下的瓶颈是理发。</p>
+    <div class="ask"><b>反问：</b>如果 AI 让写代码快了 10 倍，但需求沟通、评审和上线审批没有变快，你的项目整体会快 10 倍吗？接下来谁的时间会变得最"贵"？</div>
+
+    <h2>四、和昨天的杰文斯悖论放在一起看</h2>
+    <p>两篇讲的是同一件事的两面：一项技术进步以后，资源会流向哪里？</p>
+    <table>
+      <tr><th></th><th>杰文斯悖论</th><th>鲍莫尔成本病</th></tr>
+      <tr><td>盯着谁看</td><td>变快的那个行业</td><td>没变快的那个行业</td></tr>
+      <tr><td>发生了什么</td><td>变便宜，用量大增</td><td>相对变贵，占用的份额上升</td></tr>
+      <tr><td>什么时候成立</td><td>人们对变便宜的东西"多多益善"</td><td>人们不愿用便宜货替代它</td></tr>
+    </table>
+    <p>最后一行是关键。杯子再便宜，也不能代替理发，所以钱和人手会流向理发。反过来，如果便宜的替代品足够好，停滞行业虽然仍会变贵，却会<b>萎缩</b>，而不是占据更大份额。录制音乐之于现场演奏，就带有这种替代的味道。</p>
+
+    <h2>五、跨学科联想</h2>
+    <p><b>计算机科学。</b>阿姆达尔 1967 年讨论并行计算的论文，催生了后来的"阿姆达尔定律"：程序中无法并行的部分，决定了整体加速的上限。<a href="#s2-7">[7]</a> 一半能加速、一半不能，上限就是 2 倍，和上面的杯子与理发完全一样。</p>
+    <p><b>产品与定价。</b>当生成内容近乎免费，稀缺的会转向难以自动化的部分，例如判断、信任、现场陪伴。做产品时可以问：用户流程里，哪一环十年后仍然需要一个人的一小时？</p>
+    <p><b>公共政策。</b>教育和医疗占比上升，未必等于浪费。只看账单就砍预算，可能砍掉的是社会其实负担得起的服务。</p>
+
+    <h2>六、边界与反驳</h2>
+    <p><b>变贵不等于负担不起。</b>鲍莫尔在 2012 年的书中强调，社会承受得起这些上涨的成本。<a href="#s2-8">[8]</a> 演示里也能看到：k=4 时，理发占去 80% 的劳动，但杯子和理发都从 50 增加到 80。不过"社会整体负担得起"不保证每个家庭都负担得起，分配仍是真问题。</p>
+    <p><b>它不能解释一切涨价。</b>Helland 与 Tabarrok 主张鲍莫尔效应是美国教育和医疗变贵的主要解释，<a href="#s2-9">[9]</a> 但市场势力、贸易和政策也会影响价格。而且从 2019 年底到 2026 年 10 月，美国学费指数只涨了 15%，低于整体物价的 31%，与单纯的"成本病"预测并不一致。<a href="#s2-4">[4]</a></p>
+    <p><b>停滞不是宿命。</b>Triplett 与 Bosworth 发现，1995 年后美国服务业的劳动生产率增速追平了整体经济，他们因此宣称这种病"已被治愈"。<a href="#s2-10">[10]</a> 一个行业是否停滞，要用数据判断，不能只看它是不是"服务业"。</p>
+    <div class="ask"><b>回到开头：</b>下次听到"某行业越来越贵，一定是效率太低或太贪心"，先问两件事：它的生产率是真的下降了，还是只是没跟上？它的工资是在独自飞涨，还是在跟着大家走？</div>
+
+    <h2>参考来源</h2>
+    <ol class="src">
+      <li id="s2-1">TIME（1966）. 对 Baumol &amp; Bowen《Performing Arts: The Economic Dilemma》的报道. <a href="https://content.time.com/time/magazine/article/0,9171,836598,00.html">time.com</a></li>
+      <li id="s2-2">Baumol, W. J. (1967). Macroeconomics of Unbalanced Growth: The Anatomy of Urban Crisis. <i>American Economic Review</i> 57(3), 415–426. <a href="https://econbiz.de/Record/macroeconomics-of-unbalanced-growth-the-anatomy-of-urban-crisis-baumol-william/10001885375">EconBiz（书目）</a> · <a href="https://www.bristol.ac.uk/depts/Economics/Growth/refs/baumol.htm">University of Bristol（模型文献页）</a></li>
+      <li id="s2-3">Arriagada, P. (2026-03-30). Explore updated data on how consumer prices have changed in the United States. <a href="https://ourworldindata.org/explore-updated-data-on-how-consumer-prices-have-changed-in-the-united-states">Our World in Data</a></li>
+      <li id="s2-4">Pollock, R. (2026). 美国医院、学费与电视价格的分化（基于 BLS 数据）. <a href="https://datahub.io/blog/price-divide">DataHub</a></li>
+      <li id="s2-5">Nordhaus, W. D. (2006). Baumol's Diseases: A Macroeconomic Perspective. NBER Working Paper 12218. <a href="https://www.nber.org/papers/w12218">nber.org</a></li>
+      <li id="s2-6">Aghion, P., Jones, B. F. &amp; Jones, C. I. (2017). Artificial Intelligence and Economic Growth. NBER Working Paper 23928. <a href="https://www.nber.org/papers/w23928">nber.org</a></li>
+      <li id="s2-7">Amdahl, G. M. (1967). Validity of the single processor approach to achieving large scale computing capabilities. <a href="https://doi.org/10.1145/1465482.1465560">DOI 10.1145/1465482.1465560</a></li>
+      <li id="s2-8">Baumol, W. J. (2012). <i>The Cost Disease: Why Computers Get Cheaper and Health Care Doesn't</i>. Yale University Press. <a href="https://www.stern.nyu.edu/experience-stern/faculty-research/baumol-cost-disease">NYU Stern（内容介绍）</a></li>
+      <li id="s2-9">Helland, E. &amp; Tabarrok, A. (2019). <i>Why Are the Prices So Damn High?</i> <a href="https://www.mercatus.org/research/books/why-are-prices-so-damn-high">Mercatus Center</a></li>
+      <li id="s2-10">Triplett, J. E. &amp; Bosworth, B. P. (2003). Productivity Measurement Issues in Services Industries: "Baumol's Disease" Has Been Cured. <a href="https://www.brookings.edu/articles/productivity-measurement-issues-in-services-industries-baumols-disease-has-been-cured/">Brookings</a></li>
+    </ol>
+
+    <section class="quiz">
+      <h2>检验理解：三个问题</h2>
+      <ol>
+        <li><b>计算题：</b>起初，一次理发值 2 个杯子。后来工厂生产率变为原来的 3 倍，理发的生产率变为原来的 1.5 倍，两行业时薪始终相同。现在一次理发值几个杯子？</li>
+        <li><b>计算题：</b>沿用文中的假想经济（100 小时劳动，杯子和理发按 1:1 消费，理发 1 小时一次）。当工厂效率达到每小时 9 个杯子时，理发业占用多少小时？人们得到的杯子比起初的 50 个多还是少？</li>
+        <li><b>选择题：</b>某服务行业 20 年来价格涨幅远超平均物价。哪项证据最支持"鲍莫尔成本病"的解释？<br>A. 该行业每小时的产出逐年下降，工资没有变化。<br>B. 该行业每小时的产出基本不变，工资与全社会同步上涨。<br>C. 该行业的工资和产出都没变，利润率翻了一倍。</li>
+      </ol>
+      <p style="font-size:15px;color:var(--mute)">先自己作答，并把答案发到对话里，下一篇的难度会据此调整。</p>
+      <details><summary>查看参考答案</summary>
+        <ol>
+          <li>4 个。相对价格变为原来的 3 ÷ 1.5 = 2 倍，2 × 2 = 4。注意：理发业自己也在进步，但只要比工厂慢，它仍会相对变贵。</li>
+          <li>90 小时，杯子更多。设理发 x 小时，得到 x 次；造 x 个杯子需要 x/9 小时。x + x/9 = 100，所以 x = 90。人们得到 90 次理发和 90 个杯子，都比起初的 50 多，尽管只有 10 小时用于造杯子。</li>
+          <li>B。成本病的特征是生产率停滞，而工资被其他行业的进步带着上涨。A 是行业自身退步，C 更像是市场势力增强。</li>
+        </ol>
+      </details>
+    </section>
+  </div>
+  <script>
+  {
+    const g = id => document.getElementById('d2-' + id);
+    if (g('k') && g('ko') && g('lv') && g('lf') && g('qv') && g('qf') && g('vd')) {
+      const draw = () => {
+        const k = +g('k').value, x = 100 * k / (1 + k);
+        g('ko').textContent = k.toFixed(1) + '×';
+        g('lv').textContent = Math.round(x) + '%';
+        g('qv').textContent = String(Math.round(x));
+        g('lf').style.width = g('qf').style.width = x + '%';
+        g('vd').textContent = k === 1
+          ? '起点：两个行业一样快，一次理发值 1 个杯子，劳动时间各占一半。'
+          : '一次理发现在值 ' + k + ' 个杯子（起初是 1 个）。理发师的手艺没变，理发却贵了；同时，每个人的杯子和理发都比从前多。';
+      };
+      g('k').addEventListener('input', draw);
+      draw();
+    }
+  }
+  </script>
+</article>
+
 <article id="d2026-12-28" data-title="杰文斯悖论：更省，为什么反而更费？" data-level="中级" data-summary="效率提升让资源消耗上升还是下降，取决于需求弹性是否大于 1；从蒸汽机、照明、ATM 讲到 DeepSeek 与算力。">
   <p class="date">第 1 天 · 2026 年 12 月 28 日 · 难度：中级</p>
   <h1>杰文斯悖论：更省，为什么反而更费？</h1>
