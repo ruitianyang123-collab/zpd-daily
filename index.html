@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>最近发展区 · 每日一篇</title>
+<meta name="description" content="每日更新的中文学习日刊：每天一篇拓展认知边界的文章，含案例、反问、跨学科联想、可核实的参考来源和三道检验理解的问题。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e6e8ee);--mute:light-dark(#5a6070,#9aa1b2);--red:light-dark(#c1121f,#ff5a63);--blue:light-dark(#0b4f8a,#6fb3f0);--rule:light-dark(#d9dce3,#2a2f3a);--panel:light-dark(#f4f6f9,#161a22)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 Literata,"Noto Serif SC","Songti SC",serif;overflow-x:clip}
+.scroll{overflow-x:auto}.scroll a{flex:none}code{overflow-wrap:anywhere}html{scroll-padding-top:72px}
+a{color:var(--blue)}
+header.top{border-bottom:1px solid var(--rule);padding:18px 16px}
+header.top .in,main,footer{max-width:1240px;margin:0 auto}
+header.top .in{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline;justify-content:space-between}
+.brand{font-weight:700;font-size:19px}
+.brand span{color:var(--red)}
+nav.days{display:flex;gap:10px;font-size:15px;white-space:nowrap;padding-bottom:2px}
+nav.days a{text-decoration:none;border:1px solid var(--rule);border-radius:999px;padding:6px 14px;min-height:36px;display:inline-flex;align-items:center}
+nav.days a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+@media(min-width:900px){header.top{position:sticky;top:0;background:var(--bg);z-index:5}}
+main{padding:0 16px}
+article{padding:40px 0 64px;border-bottom:1px solid var(--rule)}
+.date{color:var(--red);font-size:15px;margin:0 0 6px}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.08;margin:0 0 14px;font-weight:700}
+.lede{font-size:19px;color:var(--mute);max-width:46em;margin:0 0 28px}
+.hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px;align-items:start;margin-bottom:36px}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
+.fig{background:var(--panel);border-radius:6px;padding:22px}
+.fig h3{margin:0 0 4px;font-size:18px}
+.fig .cap{font-size:14px;color:var(--mute);margin:0 0 16px}
+.ctl{display:grid;grid-template-columns:auto minmax(0,1fr) 4em;gap:10px 14px;align-items:center;font-size:15px;margin-bottom:18px}
+.ctl output{font-variant-numeric:tabular-nums;text-align:end;font-weight:600}
+input[type=range]{width:100%;height:44px;accent-color:var(--red)}
+.bars{display:grid;gap:14px}
+.bar .lab{display:flex;justify-content:space-between;font-size:15px;margin-bottom:4px}
+.track{position:relative;height:26px;background:light-dark(#e6e9ef,#232834);border-radius:3px}
+.fill{position:absolute;inset:0 auto 0 0;border-radius:3px;transition:width .25s}
+.base{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink)}
+@media(prefers-reduced-motion:reduce){.fill{transition:none}}
+.verdict{margin-top:18px;font-size:16px;padding-top:14px;border-top:1px solid var(--rule)}
+.verdict b{color:var(--red)}
+.formula{font-size:22px;text-align:center;margin:14px 0;color:var(--blue);font-weight:600}
+.side{font-size:16px}
+.side h2{margin-top:0}
+.body{max-width:44em}
+h2{font-size:26px;line-height:1.2;margin:40px 0 12px}
+h4{font-size:18px;margin:22px 0 6px}
+blockquote{margin:18px 0;padding:4px 0 4px 18px;border-left:3px solid var(--red);font-style:italic}
+.ask{background:var(--panel);border-left:3px solid var(--blue);padding:12px 16px;margin:18px 0;border-radius:0 4px 4px 0}
+.ask b{color:var(--blue)}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:16px 0}
+th,td{border-bottom:1px solid var(--rule);padding:9px 8px;text-align:start;vertical-align:top}
+th{font-weight:600}
+.steps{display:grid;gap:8px;margin:16px 0}
+.step{display:grid;grid-template-columns:7em minmax(0,1fr);gap:10px;align-items:center;font-size:15px}
+.step .w{height:20px;background:var(--blue);border-radius:2px}
+.step .w.r{background:var(--red)}
+ol.src{font-size:14.5px;padding-left:1.6em;line-height:1.6}
+ol.src li{margin-bottom:8px;overflow-wrap:anywhere}
+.quiz{border:2px solid var(--ink);border-radius:6px;padding:20px 22px;margin-top:36px}
+.quiz h2{margin-top:0}
+.quiz ol{padding-left:1.4em}.quiz li{margin-bottom:12px}
+details{margin-top:12px}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;color:var(--red)}
+footer{padding:28px 16px 48px;color:var(--mute);font-size:14px}
+.brand a{color:inherit;text-decoration:none}
+#feed article{display:none}#feed article.on{display:block}
+#home{display:none;max-width:1240px;margin:0 auto;padding:0 16px}#home.on{display:block}
+.homehero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;padding:48px 0 36px;border-bottom:2px solid var(--ink);align-items:end}
+@media(max-width:820px){.homehero{grid-template-columns:minmax(0,1fr)}}
+.homehero p{color:var(--mute);max-width:40em;margin:0}
+.stats{display:flex;flex-wrap:wrap;gap:28px}
+.stat b{display:block;font-size:44px;line-height:1;color:var(--red);font-variant-numeric:tabular-nums}
+.stat span{font-size:14px;color:var(--mute)}
+.list{list-style:none;margin:0;padding:0}
+.list li{border-bottom:1px solid var(--rule)}
+.list a{display:grid;grid-template-columns:8em minmax(0,1fr) 5em;gap:6px 20px;padding:22px 0;color:inherit;text-decoration:none;align-items:baseline}
+.list a:hover .t,.list a:focus-visible .t{color:var(--red)}
+.list .dt{color:var(--mute);font-size:15px;font-variant-numeric:tabular-nums}
+.list .t{font-size:22px;font-weight:700;line-height:1.3}
+.list .s{display:block;font-size:15.5px;color:var(--mute);margin-top:4px;font-weight:400}
+.list .lv{font-size:14px;color:var(--blue);text-align:end}
+@media(max-width:600px){.list a{grid-template-columns:minmax(0,1fr) auto}.list .dt{grid-column:1}.list .lv{grid-row:1;grid-column:2}.list .t{grid-column:1/-1;font-size:19px}}
+.back{display:inline-flex;align-items:center;min-height:44px;font-size:15px;margin-top:24px}
+@media(max-width:600px){body{font-size:16px}table{font-size:13px}.step{grid-template-columns:5.5em minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+  <div class="brand"><a href="#home">最近发展区 <span>·</span> 每日一篇</a></div>
+  <nav class="days scroll" aria-label="导航"><a href="#home">全部文章</a></nav>
+</div></header>
+
+<section id="home">
+  <div class="homehero">
+    <div>
+      <h1>每天往认知边界外走一步</h1>
+      <p>依据维果茨基的「最近发展区」：每篇只讲一个你还没掌握、但跳一跳就够得着的原理，配案例、反问、跨学科联想和可核实的来源，最后用三道题检验是否真懂。难度随你的作答调整。</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><b id="n"></b><span>篇文章</span></div>
+      <div class="stat"><b id="last"></b><span>最近更新</span></div>
+    </div>
+  </div>
+  <ol class="list" id="list" reversed></ol>
+</section>
+
+<main id="feed">
+<!-- NEW-ARTICLE-HERE -->
+
+<article id="d2026-12-28" data-title="杰文斯悖论：更省，为什么反而更费？" data-level="中级" data-summary="效率提升让资源消耗上升还是下降，取决于需求弹性是否大于 1；从蒸汽机、照明、ATM 讲到 DeepSeek 与算力。">
+  <p class="date">第 1 天 · 2026 年 12 月 28 日 · 难度：中级</p>
+  <h1>杰文斯悖论：更省，为什么反而更费？</h1>
+  <p class="lede">效率提升会让资源消耗下降还是上升？答案取决于一个数：需求的价格弹性。弹性大于 1，节省下来的资源会被新需求全部吃掉，甚至吃得更多。</p>
+
+  <div class="hero">
+    <div class="fig" id="jev">
+      <h3>拖动看看：效率提升之后会发生什么</h3>
+      <p class="cap">恒定弹性模型。基线（黑线）是效率提升前的用量，记为 100%。</p>
+      <div class="ctl">
+        <label for="k">效率提升倍数 k</label><input type="range" id="k" min="1.1" max="4" step="0.1" value="2"><output id="ko">2.0×</output>
+        <label for="e">需求弹性 η</label><input type="range" id="e" min="0" max="2" step="0.1" value="0.5"><output id="eo">0.5</output>
+      </div>
+      <div class="bars">
+        <div class="bar"><div class="lab"><span>服务量（人们真正想要的：动力、光、推理）</span><b id="sv"></b></div><div class="track"><div class="fill" id="sf" style="background:var(--blue)"></div><div class="base" id="sb"></div></div></div>
+        <div class="bar"><div class="lab"><span>资源消耗（煤、电、算力）</span><b id="rv"></b></div><div class="track"><div class="fill" id="rf" style="background:var(--red)"></div><div class="base" id="rb"></div></div></div>
+      </div>
+      <p class="verdict" id="vd"></p>
+    </div>
+    <div class="side">
+      <h2>核心公式</h2>
+      <p>效率提高到 k 倍，服务的有效价格降为 1/k；需求按弹性 η 增长为 k<sup>η</sup> 倍；资源消耗等于服务量除以效率：</p>
+      <p class="formula">资源消耗变化 = k<sup>η−1</sup></p>
+      <table>
+        <tr><th>弹性</th><th>结果</th></tr>
+        <tr><td>η = 0</td><td>省下的全部留住：无反弹</td></tr>
+        <tr><td>0 &lt; η &lt; 1</td><td>省一部分、被吃掉一部分：<b>部分反弹</b></td></tr>
+        <tr><td>η &gt; 1</td><td>总消耗反而上升：<b>回火</b>，即杰文斯悖论</td></tr>
+      </table>
+      <p>所以，杰文斯悖论不是一条铁律，而是一个有条件的结论。</p>
+    </div>
+  </div>
+
+  <div class="body">
+    <h2>一、DeepSeek 时刻：市场和纳德拉押了相反的方向</h2>
+    <p>2025 年 1 月，DeepSeek-R1 以低得多的成本达到接近前沿的推理能力，Nvidia 与微软股价应声下跌。市场的逻辑是：同样的智能只需要更少的算力，算力需求就该下降。微软 CEO 萨提亚·纳德拉却发了一句"Jevons paradox strikes again!"，意思是 AI 变得更便宜以后，人们会用得更多，总算力需求反而上升。<a href="#s1-1">[1]</a><a href="#s1-2">[2]</a></p>
+    <div class="ask"><b>先想一想：</b>你的直觉站在市场一边，还是纳德拉一边？先记下答案，读完再回来对照。</div>
+
+    <h2>二、1865 年：蒸汽机越省煤，英国烧的煤越多</h2>
+    <p>经济学家杰文斯在《煤炭问题》第七章里反驳了"节约用煤会减少耗煤"的看法：<a href="#s1-3">[3]</a></p>
+    <blockquote>It is wholly a confusion of ideas… The very contrary is the truth.</blockquote>
+    <p>他的推理是：瓦特蒸汽机改进以后，每单位动力的成本下降，原本用不起蒸汽机的工厂、矿井和铁路都开始用。新用途带来的需求增长，超过了每台机器省下来的煤。</p>
+    <p>理解这个推理的关键，是区分两个量：<b>资源</b>是消耗掉的东西，<b>服务</b>是人们真正想要的东西。效率提高，降低的是<i>服务</i>的价格。</p>
+    <div class="ask"><b>反问：</b>如果家里冰箱的能效翻倍，你会因此多买一台冰箱，或者让冰箱门开着吗？这个直觉说明家用制冷的需求弹性大约是多少？</div>
+
+    <h2>三、三个案例，三种结局</h2>
+    <h4>照明：两百年的"回火"</h4>
+    <p>Fouquet 与 Pearson 重建了英国 700 年的照明数据。1800 年到 2000 年间，照明服务价格降到原来的不足 1/3000，而人均照明消费增长了约 6500 倍，总消费增长了约 25000 倍。<a href="#s1-4">[4]</a></p>
+    <div class="steps" aria-label="1800 至 2000 年英国的变化倍数（对数比例示意）">
+      <div class="step"><span>人均 GDP ×15</span><div class="w" style="width:30%"></div></div>
+      <div class="step"><span>人均照明 ×6500</span><div class="w r" style="width:87%"></div></div>
+      <div class="step"><span>总照明 ×25000</span><div class="w r" style="width:100%"></div></div>
+    </div>
+    <p style="font-size:14px;color:var(--mute)">条长按对数比例绘制。</p>
+
+    <h4>家庭节能：大多只是"部分反弹"</h4>
+    <p>Sorrell 等人的综述认为，在 OECD 国家，家庭能源服务的直接反弹效应一般低于 30%。<a href="#s1-5">[5]</a> Sorrell 专门评估杰文斯悖论的论文更谨慎：回火的证据并不确凿，但经济整体层面的反弹可能比常规模型假设的大，而且回火更可能出现在<b>通用技术扩散的早期</b>。<a href="#s1-6">[6]</a><a href="#s1-7">[7]</a></p>
+
+    <h4>ATM 与银行柜员：同样的逻辑，搬到劳动力上</h4>
+    <p>ATM 替代了柜员的很多工作。Bessen 发现，美国城市地区每个网点的柜员人数从 1988 年的 20 人降到 2004 年的 13 人，但同期城市网点数量增加了 43%：开一个网点更便宜了，银行就开了更多网点，柜员的工作也转向"关系型银行"服务。<a href="#s1-8">[8]</a> 不过，这个故事后来并没有一直延续下去，美国劳工统计局预测柜员数量会下降。<a href="#s1-9">[9]</a></p>
+
+    <h2>四、跨学科联想</h2>
+    <p><b>AI 产品设计。</b>每次 token 降价，都会让一批原本"不划算"的用例变得可行，比如智能体反复自检、超长上下文、批量处理。值得问一句：我的用户需求，对价格的弹性大于 1 吗？</p>
+    <p><b>交通规划中的诱导需求。</b>拓宽道路降低了通行的"时间价格"，吸引来更多车辆，拥堵很快回来。结构和杰文斯悖论相同，只是"价格"换成了时间。</p>
+    <p><b>个人效率。</b>AI 把写周报的时间从 2 小时缩短到 20 分钟，省下的时间真的留给你了吗？还是被更多会议填满了？</p>
+
+    <h2>五、边界与反驳</h2>
+    <p><b>需求会饱和。</b>弹性不是常数，一个人每天能用的光和推理都有上限，所以回火往往只出现在扩散早期。</p>
+    <p><b>纳德拉的说法比杰文斯弱。</b>Fortune 指出，杰文斯原本的论点是资源会因效率提升而<i>更快耗尽</i>，纳德拉说的只是"使用量会增加"，两者强度不同。<a href="#s1-2">[2]</a></p>
+    <p><b>效率不等于节约政策。</b>正因为存在反弹，单靠提效未必能减排，通常还要配合价格或配额等手段。</p>
+    <div class="ask"><b>回到开头：</b>DeepSeek 事件里，市场和纳德拉各自对在哪里、错在哪里？关键不在立场，而在于判断 AI 推理需求在当时的价格区间内弹性有多大。</div>
+
+    <h2>参考来源</h2>
+    <ol class="src">
+      <li id="s1-1">NPR Planet Money, <i>What is the Jevons paradox?</i> (2025-02-04). <a href="https://www.npr.org/sections/planet-money/2025/02/04/g-s1-46018/ai-deepseek-economics-jevons-paradox">npr.org</a></li>
+      <li id="s1-2">Fortune, <i>Satya Nadella believes DeepSeek could be a win for tech</i> (2025-01-27). <a href="https://fortune.com/2025/01/27/microsoft-ceo-satya-nadella-deepseek-optimism-jevons-paradox/">fortune.com</a></li>
+      <li id="s1-3">Jevons, W. S. <i>The Coal Question</i>, Ch. VII "Of the Economy of Fuel"（公有领域全文）. <a href="https://www.econlib.org/library/YPDBooks/Jevons/jvnCQ.html?chapter_num=9">Econlib</a> · <a href="https://archive.org/stream/coalquestionani00jevogoog/coalquestionani00jevogoog_djvu.txt">1865 年初版扫描</a></li>
+      <li id="s1-4">Fouquet, R. &amp; Pearson, P. (2006). Seven Centuries of Energy Services: The Price and Use of Light in the United Kingdom (1300–2000). <i>The Energy Journal</i> 27(1). <a href="https://ideas.repec.org/a/aen/journl/2006v27-01-a07.html">IDEAS/RePEc</a></li>
+      <li id="s1-5">Sorrell, S., Dimitropoulos, J. &amp; Sommerville, M. (2009). Empirical estimates of the direct rebound effect: A review. <i>Energy Policy</i> 37, 1356–1371. <a href="https://econpapers.repec.org/RePEc:eee:enepol:v:37:y:2009:i:4:p:1356-1371">EconPapers</a></li>
+      <li id="s1-6">Sorrell, S. (2009). Jevons' Paradox revisited. <i>Energy Policy</i> 37(4), 1456–1469. DOI 10.1016/j.enpol.2008.12.003. <a href="https://ideas.repec.org/a/eee/enepol/v37y2009i4p1456-1469.html">IDEAS/RePEc</a></li>
+      <li id="s1-7">Freeman, Yearworth &amp; Preist (2016) 对 Sorrell 结论的引述. <a href="https://research-information.bris.ac.uk/ws/files/34030107/5_Freeman_Dynamics_of_Jevons_Third_Revision_2.pdf">University of Bristol（PDF）</a></li>
+      <li id="s1-8">Bessen, J. (2015). Toil and Technology. <i>IMF Finance &amp; Development</i>. <a href="https://www.imf.org/external/pubs/ft/fandd/2015/03/bessen.htm">imf.org</a></li>
+      <li id="s1-9">University of Michigan STPP, <i>Automated Teller Machine (ATM)</i> case study. <a href="https://stpp.fordschool.umich.edu/tap-case-study-library/automated-teller-machine-atm">umich.edu</a></li>
+    </ol>
+
+    <section class="quiz">
+      <h2>检验理解：三个问题</h2>
+      <ol>
+        <li><b>计算题：</b>某种服务的需求弹性 η = 0.5（恒定）。效率提高到 2 倍后，资源总消耗是上升还是下降？大约变化百分之多少？</li>
+        <li><b>计算题：</b>ATM 案例中，每个网点的柜员从 20 人降到 13 人。网点数量至少要增长百分之多少，柜员总数才能保持不变？（保留整数）</li>
+        <li><b>判断题：</b>A 是 1860 年代刚开始普及的高效蒸汽机，B 是 2020 年代一台能效翻倍的家用冰箱。哪个更可能出现"回火"？用本文的核心原理一句话说明理由。</li>
+      </ol>
+      <p style="font-size:15px;color:var(--mute)">先自己作答，并把答案发到对话里，下一篇的难度会据此调整。</p>
+      <details><summary>查看参考答案</summary>
+        <ol>
+          <li>下降。2<sup>0.5−1</sup> = 2<sup>−0.5</sup> ≈ 0.707，资源消耗约减少 29%。原本预期省 50%，实际省 29%，反弹约 41%。</li>
+          <li>20 ÷ 13 ≈ 1.538，网点数量需增长约 54%。Bessen 给出的城市网点增长是 43%，所以按这组城市数据，柜员总数其实略有下降，约为原来的 93%。</li>
+          <li>A。通用技术在扩散早期有大量尚未被满足的潜在用途，需求弹性大于 1；冰箱需求早已饱和，弹性接近 0，只会出现很小的部分反弹。</li>
+        </ol>
+      </details>
+    </section>
+  </div>
+</article>
+
+</main>
+
+<footer>每天早上更新一篇。所有关键事实都附有可核实的来源链接；如发现错误，请在对话中指出。</footer>
+
+<script>
+{
+  const esc = s => String(s || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const arts = [...document.querySelectorAll('#feed article')];
+  const fmt = id => { const d = id.slice(1).split('-'); return `${d[0]} 年 ${+d[1]} 月 ${+d[2]} 日`; };
+  document.getElementById('list').innerHTML = arts.map(a => `<li><a href="#${a.id}"><span class="dt">${fmt(a.id)}</span><span class="t">${esc(a.dataset.title)}<span class="s">${esc(a.dataset.summary)}</span></span><span class="lv">${esc(a.dataset.level)}</span></a></li>`).join('');
+  document.getElementById('n').textContent = arts.length;
+  if (arts[0]) { const d = arts[0].id.slice(1).split('-'); document.getElementById('last').textContent = `${+d[1]}/${+d[2]}`; }
+  arts.forEach(a => a.querySelector('.body')?.insertAdjacentHTML('beforeend', '<a class="back" href="#home">← 返回全部文章</a>'));
+  const home = document.getElementById('home');
+  const route = () => {
+    const h = decodeURIComponent(location.hash.slice(1));
+    const el = h && document.getElementById(h);
+    const art = el && el.closest && el.closest('#feed article');
+    arts.forEach(a => a.classList.toggle('on', a === art));
+    home.classList.toggle('on', !art);
+    if (art && el === art) scrollTo(0, 0);
+    else if (art) el.scrollIntoView();
+    else scrollTo(0, 0);
+  };
+  addEventListener('hashchange', route);
+  route();
+
+  const jev = document.getElementById('jev');
+  if (jev) {
+    const $ = id => document.getElementById(id);
+    const pct = x => Math.round(x * 100) + '%';
+    const draw = () => {
+      const k = +$('k').value, e = +$('e').value;
+      const s = k ** e, r = k ** (e - 1);
+      const m = Math.max(s, r, 1) * 1.08;
+      $('ko').textContent = k.toFixed(1) + '×';
+      $('eo').textContent = e.toFixed(1);
+      $('sv').textContent = pct(s);
+      $('rv').textContent = pct(r);
+      $('sf').style.width = (s / m * 100) + '%';
+      $('rf').style.width = (r / m * 100) + '%';
+      $('sb').style.left = $('rb').style.left = (1 / m * 100) + '%';
+      const expected = 1 - 1 / k, actual = 1 - r;
+      const reb = Math.round((1 - actual / expected) * 100);
+      let v;
+      if (e === 0) v = '<b>无反弹</b>：省下的 ' + pct(expected) + ' 资源全部留住。';
+      else if (r < 1) v = '<b>部分反弹</b>：原本预期省 ' + pct(expected) + '，实际只省 ' + pct(actual) + '，反弹约 ' + reb + '%。';
+      else if (r === 1) v = '<b>完全抵消</b>：新需求恰好吃掉所有节省。';
+      else v = '<b>回火</b>：资源消耗反而上升到 ' + pct(r) + '，这就是杰文斯悖论。';
+      $('vd').innerHTML = v;
+    };
+    $('k').addEventListener('input', draw);
+    $('e').addEventListener('input', draw);
+    draw();
+  }
+}
+</script>
+</body>
+</html>
