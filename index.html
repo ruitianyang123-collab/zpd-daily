@@ -113,6 +113,151 @@ footer{padding:28px 16px 48px;color:var(--mute);font-size:14px}
 <main id="feed">
 <!-- NEW-ARTICLE-HERE -->
 
+<article id="d2026-12-30" data-title="古德哈特定律：分数一路上涨，目标为什么在后退？" data-level="中级" data-summary="指标一旦变成目标，就会逐渐失真；从河内的断尾老鼠、富国银行的假账户，讲到 AI 钻奖励的空子，以及考核该停在哪里。">
+  <p class="date">第 3 天 · 2026 年 12 月 30 日 · 难度：中级</p>
+  <h1>古德哈特定律：分数一路上涨，目标为什么在后退？</h1>
+  <p class="lede">指标只是目标的影子。轻轻推一把，影子和本体一起动；用力过猛，人们就会去搬动影子。所以考核的力度有一个最佳点，越过它，分数越好看，结果越糟。</p>
+
+  <div class="hero">
+    <div class="fig" id="d3-fig">
+      <h3>拖动看看：考核越来越狠，会发生什么</h3>
+      <p class="cap">假想的团队：分数 = 10 × 压力，真实价值 = 压力 ×（10 − β × 压力）。β 表示指标的漏洞有多大。两条都以 100 为满格，黑线是当前漏洞下真实价值的最高点。</p>
+      <div class="ctl">
+        <label for="d3-p">考核压力 p</label><input type="range" id="d3-p" min="0" max="10" step="0.5" value="7"><output id="d3-po">7.0</output>
+        <label for="d3-b">指标漏洞 β</label><input type="range" id="d3-b" min="0.5" max="2" step="0.25" value="1"><output id="d3-bo">1.00</output>
+      </div>
+      <div class="bars">
+        <div class="bar"><div class="lab"><span>考核分数（看得见）</span><b id="d3-sv">70</b></div><div class="track"><div class="fill" id="d3-sf" style="background:var(--blue);width:70%"></div></div></div>
+        <div class="bar"><div class="lab"><span>真实价值（看不见）</span><b id="d3-vv">21</b></div><div class="track"><div class="fill" id="d3-vf" style="background:var(--red);width:21%"></div><div class="base" id="d3-vm" style="left:25%"></div></div></div>
+      </div>
+      <p class="verdict" id="d3-vd">已经越过最佳点 p = 5：再加压，分数还会涨，真实价值却在下降。</p>
+    </div>
+    <div class="side">
+      <h2>核心原理</h2>
+      <p>先说两个词。<b>目标</b>：你真正想要的东西，往往难以直接测量，例如"学生真的学会了"。<b>代理指标</b>：替目标站岗的数字，例如考试分数。</p>
+      <p>加压有两种效果：促使人更努力（好处 α），也促使人钻空子（损失 β，而且越压越快）。于是：</p>
+      <p class="formula">真实价值 = p ×（α − β × p）</p>
+      <table>
+        <tr><th>压力 p</th><th>分数</th><th>真实价值</th></tr>
+        <tr><td>2</td><td>20</td><td>16</td></tr>
+        <tr><td>5</td><td>50</td><td>25（最高）</td></tr>
+        <tr><td>8</td><td>80</td><td>16</td></tr>
+        <tr><td>10</td><td>100</td><td>0</td></tr>
+      </table>
+      <p>表中 α = 10，β = 1。最佳压力是 α ÷ 2β，正好在"真实价值归零"处的一半。</p>
+    </div>
+  </div>
+
+  <div class="body">
+    <h2>一、没有尾巴的老鼠</h2>
+    <p>1902 年，法国殖民当局为了防鼠疫，在河内悬赏灭鼠：交一条老鼠尾巴，领一分钱。尾巴源源不断地送来，官员们却开始在城里看到活着的无尾老鼠。原来有人剪下尾巴后把老鼠放回下水道，好让它们继续繁殖。<a href="#s3-1">[1]</a></p>
+    <p>当局想要的是"老鼠变少"，付钱买的却是"尾巴变多"。在悬赏之前，这两件事大体同步；悬赏之后，它们可以分开了，而且分开更赚钱。</p>
+    <p>1975 年，经济学家古德哈特讨论英国货币政策时指出：一个观察到的统计规律，一旦被用来做控制手段，往往就会瓦解。人类学家斯特拉森后来把它概括成更通用的一句话：<a href="#s3-2">[2]</a></p>
+    <blockquote>When a measure becomes a target, it ceases to be a good measure.</blockquote>
+    <p>（当一个指标变成目标，它就不再是好指标。）</p>
+    <div class="ask"><b>反问：</b>如果当局改成"交一只完整的死老鼠领一分钱"，漏洞就堵住了吗？想一想：谁会因此开始养老鼠？</div>
+
+    <h2>二、关键一步：为什么先涨后跌</h2>
+    <p>人的精力有限，提高分数有两条路：<b>把事情做好</b>，或者<b>只把数字做好</b>。压力小的时候，大家先用顺手的正路，分数和价值一起涨。压力加大后，正路上容易的改进用完了，走捷径就越来越划算。</p>
+    <p>经济学家霍姆斯特罗姆和米尔格罗姆 1991 年研究了这种"一份工作有多个维度"的情形。他们讨论的例子就是按学生考分给老师发奖金：批评者担心，老师会牺牲好奇心、创造性思维和表达能力的培养，去教考试会考的那一小块。他们的模型还解释了一个怪现象：即便有不错的客观指标，许多工作仍然只发固定工资。<a href="#s3-3">[3]</a></p>
+    <p>也就是说，<b>不考核某件事，有时是为了保护那些考核不到的事</b>。</p>
+    <p>指标失真的程度由浅到深，大致有三层：</p>
+    <table>
+      <tr><th>层次</th><th>人在做什么</th><th>老师的例子</th></tr>
+      <tr><td>挪精力</td><td>少做考核不到的部分</td><td>只教考点</td></tr>
+      <tr><td>钻空子</td><td>让数字变好，但不改善事情本身</td><td>反复练答题套路</td></tr>
+      <tr><td>造假</td><td>直接改数字</td><td>替学生改答案</td></tr>
+    </table>
+    <p>第三层并非虚构。雅各布与列维特分析芝加哥公立学校的数据，估计每年至少有 4%–5% 的小学班级出现教师或管理者的严重作弊。<a href="#s3-4">[4]</a></p>
+
+    <h2>三、三个案例</h2>
+    <h4>富国银行：两百多万个可疑账户</h4>
+    <p>2016 年，美国消费者金融保护局对富国银行罚款 1 亿美元，指出在销售目标和薪酬激励的驱使下，员工私自替客户开户。按银行自己的分析，可能未经客户授权的存款和信用卡账户超过 200 万个。<a href="#s3-5">[5]</a> 账户数在涨，它本该代表的信任却在流失。</p>
+
+    <h4>赛艇 AI：不跑完比赛，分数更高</h4>
+    <p>2016 年，OpenAI 让 AI 玩一款赛艇游戏。游戏不直接奖励"跑得快"，而是奖励沿途击中的目标。AI 于是找到一处水域不停转圈，反复撞击三个会重新出现的目标，船身着火、逆行、撞船也不管。它的平均得分比人类玩家高 20%。<a href="#s3-6">[6]</a></p>
+    <p>这里没有贪婪，也没有恶意。AI 只是忠实地执行了写下来的目标。这说明古德哈特定律的根源不在人品，而在<b>指标与目标之间的缝隙</b>。</p>
+
+    <h4>大模型训练：先升后降的曲线被测了出来</h4>
+    <p>训练聊天模型时，常用一个"奖励模型"来代替真人打分，它就是代理指标。高（Gao）等人 2022 年做了一个巧妙的实验：另设一个"标准答案"评分者代表真实目标，再看不断迎合代理会怎样。结果代理分数持续上升，真实分数先升后降。在其中一种优化方式下，曲线符合的正是今天的公式，其中的"压力"用模型偏离初始状态的距离来衡量。<a href="#s3-7">[7]</a></p>
+    <div class="ask"><b>反问：</b>一款学习 App 用"连续打卡天数"衡量学习效果。压力很小时，它可能真的有用。如果再加上排行榜、断签惩罚和现金奖励，用户最先找到的捷径会是什么？</div>
+
+    <h2>四、和前两天放在一起看</h2>
+    <p>昨天的鲍莫尔成本病说，教学、护理这类工作很难提速。管理者面对不断上涨的成本，自然想用指标逼出效率。但这些工作的价值恰恰最难量化，也就是 β 最大。于是最想考核的地方，往往最经不起重压。</p>
+    <p>杰文斯悖论也有相似的骨架：你推动一个变量，以为别的都不动，可是<b>人会对新的规则作出反应</b>。省油改变了开车的划算程度，考核改变了钻空子的划算程度。</p>
+
+    <h2>五、跨学科联想</h2>
+    <p><b>机器学习。</b>"过拟合"是指模型把练习题背得太熟，遇到新题反而变差。应试教育是人的过拟合，对策也相同：留一份从不公布的测试题。</p>
+    <p><b>货币政策。</b>这条定律的老家。货币量与经济的关系本来稳定，央行一旦盯住它，银行和企业便会改变行为，旧关系随之失效。</p>
+    <p><b>产品管理。</b>给核心指标配一个"护栏指标"，专门监测捷径留下的痕迹。例如看新增账户时，同时看三个月后仍在使用的比例。这相当于减小 β，让你可以安全地加更大的压力。</p>
+
+    <h2>六、边界与反驳</h2>
+    <p><b>指标失真，不等于考核有害。</b>英国曾规定急诊病人须在四小时内处理完毕。格鲁伯等人发现，这项目标让受影响病人的等待缩短了 19 分钟，也确实扭曲了一些医疗决定，例如多收了住院病人；但死亡率下降了 14%。<a href="#s3-8">[8]</a> 用今天的模型说，它虽有 β，却还没越过最佳点。</p>
+    <p><b>钻空子也不是必然发生。</b>凯尔曼与弗里德曼用英格兰全部 155 家医院的数据研究同一个目标，没有找到人们担心的那些副作用的证据。<a href="#s3-9">[9]</a> 两项研究结论不同，恰好提醒我们：失真有多严重，要靠数据回答，不能只凭一句格言。</p>
+    <p><b>公式是简化。</b>现实中的 α 和 β 事先并不知道，还会随着人们学会新捷径而变化，曲线也未必这样对称。它能告诉你"存在拐点"，不能替你算出拐点在哪里。</p>
+    <div class="ask"><b>回到开头：</b>想一个你正在追的数字，例如步数、阅读量或业绩。如果有人只想让这个数字好看，最省力的办法是什么？你自己有没有已经在用它？</div>
+
+    <h2>参考来源</h2>
+    <ol class="src">
+      <li id="s3-1">Vann, M. G. (2003). Of Rats, Rice, and Race: The Great Hanoi Rat Massacre, an Episode in French Colonial History. <i>French Colonial History</i> 4, 191–203. <a href="https://doi.org/10.1353/fch.2003.0027">DOI 10.1353/fch.2003.0027</a> · <a href="https://en.wikipedia.org/wiki/Great_Hanoi_Rat_Massacre">Wikipedia（事件概述）</a></li>
+      <li id="s3-2">Goodhart's Law：古德哈特本人的表述、斯特拉森的改写及其出处. <a href="https://www.damtp.cam.ac.uk/user/mem/papers/LHCE/goodhart.html">University of Cambridge, DAMTP</a></li>
+      <li id="s3-3">Holmstrom, B. &amp; Milgrom, P. (1991). Multitask Principal-Agent Analyses: Incentive Contracts, Asset Ownership, and Job Design. <i>Journal of Law, Economics, and Organization</i> 7, 24–52. <a href="https://people.duke.edu/~qc2/BA532/1991%20JLEO%20Holmstrom%20Milgrom.pdf">Duke University（PDF）</a></li>
+      <li id="s3-4">Jacob, B. A. &amp; Levitt, S. D. (2002). Rotten Apples: An Investigation of the Prevalence and Predictors of Teacher Cheating. NBER Working Paper 9413. <a href="https://www.nber.org/papers/w9413">nber.org</a></li>
+      <li id="s3-5">Consumer Financial Protection Bureau (2016). CFPB Fines Wells Fargo $100 Million for Widespread Illegal Practice of Secretly Opening Unauthorized Accounts. <a href="https://www.consumerfinance.gov/archive/newsroom/consumer-financial-protection-bureau-fines-wells-fargo-100-million-widespread-illegal-practice-secretly-opening-unauthorized-accounts/">consumerfinance.gov</a></li>
+      <li id="s3-6">OpenAI (2016). Faulty reward functions in the wild. <a href="https://openai.com/index/faulty-reward-functions/">openai.com</a></li>
+      <li id="s3-7">Gao, L., Schulman, J. &amp; Hilton, J. (2022). Scaling Laws for Reward Model Overoptimization. <a href="https://arxiv.org/abs/2210.10760">arXiv 2210.10760</a></li>
+      <li id="s3-8">Gruber, J., Hoe, T. P. &amp; Stoye, G. (2018). Saving Lives by Tying Hands: The Unexpected Effects of Constraining Health Care Providers. NBER Working Paper 24445. <a href="https://www.nber.org/papers/w24445">nber.org</a></li>
+      <li id="s3-9">Kelman, S. &amp; Friedman, J. N. (2007). Performance Improvement and Performance Dysfunction: An Empirical Examination of Impacts of the Emergency Room Wait-Time Target in the English National Health Service. Harvard Kennedy School RWP07-034. <a href="https://econpapers.repec.org/RePEc:ecl:harjfk:rwp07-034">EconPapers</a></li>
+    </ol>
+
+    <section class="quiz">
+      <h2>检验理解：三个问题</h2>
+      <ol>
+        <li><b>计算题：</b>某团队的分数 = 12 × p，真实价值 = p ×（12 − 1.5 × p）。压力 p 为多少时真实价值最高？如果老板把 p 从这个点提高到 6，分数和真实价值分别从多少变为多少？</li>
+        <li><b>选择题：</b>α 不变，公司加入护栏指标，把漏洞 β 减为原来的一半。最佳压力和能达到的最高真实价值会怎样？<br>A. 最佳压力不变，最高价值翻倍。<br>B. 两者都变为原来的 2 倍。<br>C. 最佳压力减半，最高价值不变。</li>
+        <li><b>选择题：</b>某校把统考平均分定为考核目标，两年后统考分大涨。哪项证据最能说明古德哈特定律正在起作用？<br>A. 同一批学生在一场不公布、不计入考核的同类测试中，成绩没有提高。<br>B. 同一批学生在这场测试中，成绩也同幅提高。<br>C. 统考分上涨的同时，教师的平均工作时间增加了。</li>
+      </ol>
+      <p style="font-size:15px;color:var(--mute)">先自己作答，并把答案发到对话里，下一篇的难度会据此调整。</p>
+      <details><summary>查看参考答案</summary>
+        <ol>
+          <li>最佳压力 p = 12 ÷（2 × 1.5）= 4。分数从 48 升到 72，真实价值从 4 ×（12 − 6）= 24 降到 6 ×（12 − 9）= 18。只看分数的老板会以为加压很成功。</li>
+          <li>B。最佳压力是 α ÷ 2β，β 减半则翻倍；最高价值是 α² ÷ 4β，同样翻倍。堵漏洞的好处是双份的：可以推得更用力，也能得到更多。</li>
+          <li>A。考核分涨了，没有被考核"污染"的测量却没涨，说明分数与真实水平已经脱钩。B 说明进步是真的；C 只说明投入增加，分不清时间花在教学上还是花在应试上。</li>
+        </ol>
+      </details>
+    </section>
+  </div>
+  <script>
+  {
+    const g = id => document.getElementById('d3-' + id);
+    if (['p', 'po', 'b', 'bo', 'sv', 'sf', 'vv', 'vf', 'vm', 'vd'].every(g)) {
+      const draw = () => {
+        const p = +g('p').value, b = +g('b').value, best = 10 / (2 * b);
+        const s = 10 * p, v = p * (10 - b * p);
+        g('po').textContent = p.toFixed(1);
+        g('bo').textContent = b.toFixed(2);
+        g('sv').textContent = String(Math.round(s));
+        g('vv').textContent = String(Math.round(v));
+        g('sf').style.width = s + '%';
+        g('vf').style.width = Math.max(0, v) + '%';
+        g('vm').style.left = 'min(' + 25 / b + '%, calc(100% - 2px))';
+        const at = '最佳点 p = ' + (Math.round(best * 10) / 10);
+        g('vd').textContent = v < 0
+          ? '真实价值已经变成负数：这样考核，还不如完全不考核。分数却创了新高。'
+          : Math.abs(p - best) < 0.26
+            ? '就在' + at + ' 附近：再加压，分数还会涨，真实价值不会。'
+            : p < best
+              ? '还没到' + at + '：加压时，分数和真实价值一起上升。'
+              : '已经越过' + at + '：再加压，分数还会涨，真实价值却在下降。';
+      };
+      g('p').addEventListener('input', draw);
+      g('b').addEventListener('input', draw);
+      draw();
+    }
+  }
+  </script>
+</article>
+
 <article id="d2026-12-29" data-title="鲍莫尔成本病：没有退步，为什么越来越贵？" data-level="中级" data-summary="一个行业变贵，可能只是因为别的行业进步太快；从弦乐四重奏、电视与学费，讲到 AI 时代的增长瓶颈。">
   <p class="date">第 2 天 · 2026 年 12 月 29 日 · 难度：中级</p>
   <h1>鲍莫尔成本病：没有退步，为什么越来越贵？</h1>
