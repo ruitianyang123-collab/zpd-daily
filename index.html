@@ -113,6 +113,145 @@ footer{padding:28px 16px 48px;color:var(--mute);font-size:14px}
 <main id="feed">
 <!-- NEW-ARTICLE-HERE -->
 
+<article id="d2026-12-31" data-title="均值回归：为什么批评看起来总比表扬管用？" data-level="中级" data-summary="极端成绩里总掺着运气，下一次运气不会照样重来；从飞行教练的错觉、测速相机和足球换帅，讲到怎样判断一项措施是否真的有效。">
+  <p class="date">第 4 天 · 2026 年 12 月 31 日 · 难度：中级</p>
+  <h1>均值回归：为什么批评看起来总比表扬管用？</h1>
+  <p class="lede">特别好或特别差的成绩，通常是实力加上一份特别的运气。实力会留下，运气不会照样重来，所以下一次往往更接近平均。如果你恰好在最差的时候出手，好转就会被记到你的功劳上。</p>
+
+  <div class="hero">
+    <div class="fig" id="d4-fig">
+      <h3>拖动看看：什么都不做，下一次会怎样</h3>
+      <p class="cap">假想的考试，全班平均 70 分（黑线），两次之间没有任何表扬、批评或补课。r 表示成绩有多稳定：1 是全靠实力，0 是全凭运气。</p>
+      <div class="ctl">
+        <label for="d4-x">第一次得分</label><input type="range" id="d4-x" min="40" max="100" step="1" value="50"><output id="d4-xo">50</output>
+        <label for="d4-r">稳定程度 r</label><input type="range" id="d4-r" min="0" max="1" step="0.05" value="0.5"><output id="d4-ro">0.50</output>
+      </div>
+      <div class="bars">
+        <div class="bar"><div class="lab"><span>第一次得分</span><b id="d4-av">50</b></div><div class="track"><div class="fill" id="d4-af" style="background:var(--blue);width:50%"></div><div class="base" style="left:70%"></div></div></div>
+        <div class="bar"><div class="lab"><span>第二次的预期得分</span><b id="d4-bv">60</b></div><div class="track"><div class="fill" id="d4-bf" style="background:var(--red);width:60%"></div><div class="base" style="left:70%"></div></div></div>
+      </div>
+      <p class="verdict" id="d4-vd">没有人做任何事，预期也会上升 10 分。如果你刚批评过这名学生，很容易以为是批评起了作用。</p>
+    </div>
+    <div class="side">
+      <h2>核心原理</h2>
+      <p>把一次成绩拆成两部分：<b>实力</b>（下次还在）和<b>运气</b>（状态、题目、天气，下次重新抽签）。</p>
+      <p><b>r</b> 是两次成绩的相关程度，可以粗略理解为"人与人的分数差距里，有多大比例来自稳定的实力"。于是：</p>
+      <p class="formula">下次预期 = 平均 + r ×（这次 − 平均）</p>
+      <table>
+        <tr><th>第一次</th><th>下次预期</th><th>变化</th></tr>
+        <tr><td>90</td><td>80</td><td>降 10</td></tr>
+        <tr><td>70</td><td>70</td><td>不变</td></tr>
+        <tr><td>50</td><td>60</td><td>升 10</td></tr>
+      </table>
+      <p>表中平均为 70，r = 0.5。只要 r 小于 1，离平均越远，预期回来得越多。</p>
+    </div>
+  </div>
+
+  <div class="body">
+    <h2>一、教练的经验错在哪里</h2>
+    <p>心理学家特沃斯基和卡尼曼在 1974 年的论文里记下一段讨论。有经验的飞行教练说：学员做出一次特别平稳的降落，表扬之后，下一次通常变差；降落得很糟，严厉批评之后，下一次通常变好。教练由此断定，表扬有害，批评有益。<a href="#s4-1">[1]</a></p>
+    <p>教练看到的现象是真的，结论却站不住。一次特别漂亮的降落，多半是水平加上好运；一次特别糟的降落，多半是水平加上霉运。即使教练一言不发，下一次也会各自向学员的平常水平靠拢。</p>
+    <p>论文还指出一个令人不安的推论：我们通常在别人表现好时奖励，表现差时惩罚。于是单凭运气，<b>惩罚之后常常见到好转，奖励之后常常见到退步</b>。生活在不断地教我们一个错误的道理。</p>
+    <div class="ask"><b>反问：</b>你上一次"发了火，事情果然好转"是什么时候？如果当时你什么也没说，事情有多大可能照样好转？</div>
+
+    <h2>二、关键一步：它不是一股把人拉向平庸的力</h2>
+    <p>1886 年，高尔顿分析了 205 对父母和他们九百多名成年子女的身高。他把父母身高合成一个"中亲"值，发现子女偏离平均的幅度，平均只有中亲的三分之二：高个子父母的孩子仍然偏高，但没有父母那么突出；矮个子父母的孩子也相应地没那么矮。<a href="#s4-2">[2]</a></p>
+    <p>这很像有一股力量，一代代把人拉向中等。但高尔顿在同一篇文章里也倒过来算：从子女出发看父母，父母偏离平均的幅度只有子女的三分之一。<a href="#s4-2">[2]</a></p>
+    <p>孩子的身高不可能反过来影响父母。既然<b>时间倒着走，回归照样出现</b>，它就不是某种原因造成的结果，而是"先挑出极端者，再看另一个相关的数"时必然出现的统计现象。</p>
+    <p>还有一个常见误会：既然两头都往中间靠，人群岂不是越来越整齐？不会。今天的第一名回落时，另一些人正好撞上好运，补到高处。<b>换了人，两端并没有消失。</b></p>
+    <p>1933 年就有人栽在这里。统计学家塞克里斯特出版《商业中平庸的胜利》，用大量图表说明：起初最好的企业逐渐变差，最差的逐渐变好，似乎大家都在走向平庸。霍特林在书评中指出，这是分组方法造成的假象：如果改按最后一年的名次分组，再往回看，各组反而是散开的。<a href="#s4-3">[3]</a></p>
+    <blockquote>The seeming convergence is a statistical fallacy, resulting from the method of grouping.</blockquote>
+    <p>（这种表面上的趋同是一个统计谬误，由分组方法造成。）</p>
+
+    <h2>三、两个案例：功劳该算给谁</h2>
+    <h4>测速相机：从 52% 到 18%</h4>
+    <p>英国曾大规模安装测速相机，而许多相机恰恰装在近期事故异常多的地点。事故多，一部分因为路段危险，一部分因为那几年运气差。就算不装相机，事故数也会回落一些。</p>
+    <p>研究者取了 216 个城区地点，把这部分影响单独估算出来。下面是死亡或重伤事故的降幅：<a href="#s4-4">[4]</a></p>
+    <table>
+      <tr><th>相机类型</th><th>只扣除全国趋势</th><th>再扣除均值回归</th></tr>
+      <tr><td>流动式（164 处）</td><td>降 51.6%</td><td>降 17.6%</td></tr>
+      <tr><td>固定式（52 处）</td><td>降 38.9%</td><td>降 23.5%</td></tr>
+    </table>
+    <p>请注意两件事。第一，流动式相机表面上的功劳，约三分之二来自均值回归。第二，扣完之后仍有降幅：这份综述的结论是，相机确实减少了事故，效果超出了均值回归所能解释的部分。它也提醒，这批地点不能代表全国。<a href="#s4-4">[4]</a></p>
+
+    <h4>足球换帅：没换的球队也好转了</h4>
+    <p>球队连败，老板换掉主教练，战绩回升。这算换帅有效吗？范乌尔斯和范图伊尔研究了荷兰顶级联赛 14 个赛季。换帅之后，球队的表现确实比之前好。但他们又找来一组对照：处境相似、却没有换帅的情形。结果这些球队也好转了。两人的结论是，赛季中途换帅并不能提高成绩。<a href="#s4-5">[5]</a></p>
+    <p>这里的关键工具叫<b>对照组</b>：一群起点同样糟糕、但没有接受措施的对象。它们的变化告诉你"什么都不做会怎样"。</p>
+    <p class="formula">真实效果 ≈ 做了的变化 − 没做的变化</p>
+    <div class="ask"><b>反问：</b>感冒最难受的那天，你吃了某种偏方，三天后好了。要判断偏方是否有效，你缺少的是哪一组人？</div>
+
+    <h2>四、和前几天放在一起看</h2>
+    <p>昨天的古德哈特定律说，指标一旦成为目标就会失真。均值回归补上了更基本的一层：<b>即使没有人钻空子，只要按分数挑出第一名，你也顺带挑中了运气。</b>分数越不稳定，冠军的实力就越被高估。</p>
+    <p>两者可以这样区分：钻空子的人，考核分数会一直很高，真实水平却没跟上；靠运气的人，再考一次，分数自己就会掉下来。</p>
+
+    <h2>五、跨学科联想</h2>
+    <p><b>医学。</b>病人往往在症状最重时就诊，之后的好转里混着自然波动。所以新药试验要设对照组，并且随机分组。</p>
+    <p><b>产品实验。</b>同时测试 20 个方案，选出提升最大的一个上线，正式数据常常不如测试时漂亮。胜出者多半既有真本事，也有好手气。先用新的一批用户复测，再宣布战果。</p>
+    <p><b>机器学习。</b>从许多模型中挑出验证集得分最高的那个，它在新数据上的成绩通常会低一点。这也是要另留一份测试集的原因。</p>
+
+    <h2>六、边界与反驳</h2>
+    <p><b>它不等于"干预无效"。</b>均值回归只说明，单看前后对比不足以证明有效。测速相机的例子正好两者兼有：功劳被夸大，但不是零。</p>
+    <p><b>它不是命运。</b>公式说的是一群人的平均预期，不是对某个人的断言。有人第二次会考得更极端。学员也可能真的在进步，这时"平均"本身就在上移。</p>
+    <p><b>要问清楚回到谁的平均。</b>一位顶尖飞行员失手后，会回到他自己的高水平，而不是全体学员的平均。了解一个人的历史记录越多，你的预测就越应该靠向他自己的平均。</p>
+    <p><b>有办法应对。</b>流行病学家巴内特等人专门写过一篇教程，说明怎样在研究设计和数据分析两个阶段处理它。<a href="#s4-6">[6]</a> 日常生活中最好用的两招是：出手之前多量几次，不要只凭一次极端结果；尽量留一组不处理的对象作比较。</p>
+    <div class="ask"><b>回到今天：</b>年终总结时，如果公司只给今年业绩最差的部门派去顾问，明年它们几乎必然"见效"。你会要求看哪个数字，才肯相信顾问的功劳？</div>
+
+    <h2>参考来源</h2>
+    <ol class="src">
+      <li id="s4-1">Tversky, A. &amp; Kahneman, D. (1974). Judgment under Uncertainty: Heuristics and Biases. <i>Science</i> 185(4157), 1124–1131. <a href="https://sites.stat.washington.edu/peter/498.Sp16/Tversky.pdf">University of Washington（PDF）</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/17835457/">PubMed</a></li>
+      <li id="s4-2">Galton, F. (1886). Regression towards Mediocrity in Hereditary Stature. <i>Journal of the Anthropological Institute</i> 15, 246–263. <a href="https://www.york.ac.uk/depts/maths/histstat/galton_reg.htm">University of York（全文）</a></li>
+      <li id="s4-3">Friedman, M. (1992). Do Old Fallacies Ever Die? <i>Journal of Economic Literature</i> 30(4), 2129–2132（文中引述霍特林 1933 年的书评）. <a href="https://cooperative-individualism.org/friedman-milton_do-old-fallacies-ever-die-1992-dec.pdf">全文（PDF）</a> · <a href="https://en.wikipedia.org/wiki/Horace_Secrist">Wikipedia（塞克里斯特）</a></li>
+      <li id="s4-4">Allsop, R. (2010). The Effectiveness of Speed Cameras: A Review of Evidence. RAC Foundation，表 3 及主要结论. <a href="https://www.racfoundation.org/wp-content/uploads/efficacy_of_speed_cameras_allsop_181110.pdf">racfoundation.org（PDF）</a></li>
+      <li id="s4-5">van Ours, J. C. &amp; van Tuijl, M. A. (2016). In-Season Head-Coach Dismissals and the Performance of Professional Football Teams. <i>Economic Inquiry</i> 54(1), 591–604. <a href="https://econpapers.repec.org/RePEc:bla:ecinqu:v:54:y:2016:i:1:p:591-604">EconPapers（摘要）</a></li>
+      <li id="s4-6">Barnett, A. G., van der Pols, J. C. &amp; Dobson, A. J. (2005). Regression to the mean: what it is and how to deal with it. <i>International Journal of Epidemiology</i> 34(1), 215–220. <a href="https://pubmed.ncbi.nlm.nih.gov/15333621/">PubMed</a></li>
+    </ol>
+
+    <section class="quiz">
+      <h2>检验理解：三个问题</h2>
+      <ol>
+        <li><b>计算题：</b>某项测试全体平均 60 分，两次成绩的稳定程度 r = 0.4。甲第一次得 90 分，乙第一次得 35 分。如果两人在两次测试之间什么都没做，第二次的预期得分各是多少？</li>
+        <li><b>选择题：</b>公司从 1000 家门店中选出业绩最差的 100 家，随机让其中 50 家参加培训，另外 50 家不参加。一年后，参加的平均增长 12%，没参加的平均增长 9%。培训的效果最合理的估计是多少？<br>A. 约 12 个百分点。<br>B. 约 9 个百分点。<br>C. 约 3 个百分点。</li>
+        <li><b>判断题：</b>"高分者下次倾向于降低，低分者下次倾向于升高，所以同一个班多考几次，分数差距会越来越小。"这句话对还是错？</li>
+      </ol>
+      <p style="font-size:15px;color:var(--mute)">先自己作答，并把答案发到对话里，下一篇的难度会据此调整。</p>
+      <details><summary>查看参考答案</summary>
+        <ol>
+          <li>甲：60 + 0.4 ×（90 − 60）= 72 分。乙：60 + 0.4 ×（35 − 60）= 50 分。甲预期降 18 分，乙预期升 15 分，都与表扬或批评无关。</li>
+          <li>C。没参加培训的 50 家同样起点很差，它们增长的 9% 代表"什么都不做"时的变化，其中包括均值回归和大环境的影响。12% − 9% = 3 个百分点，才是培训可能带来的部分。</li>
+          <li>错。回落的是"上次的高分者"这群人，而每次考试都会有新的人因为好运冲到高处、因为霉运跌到低处。只要实力和运气的波动幅度不变，全班的分数差距就不会缩小。塞克里斯特犯的正是这个错误。</li>
+        </ol>
+      </details>
+    </section>
+  </div>
+  <script>
+  {
+    const g = id => document.getElementById('d4-' + id);
+    if (['x', 'xo', 'r', 'ro', 'av', 'af', 'bv', 'bf', 'vd'].every(g)) {
+      const draw = () => {
+        const x = +g('x').value, r = +g('r').value;
+        const y = 70 + r * (x - 70), d = Math.round((y - x) * 10) / 10;
+        g('xo').textContent = String(x);
+        g('ro').textContent = r.toFixed(2);
+        g('av').textContent = String(x);
+        g('bv').textContent = String(Math.round(y * 10) / 10);
+        g('af').style.width = x + '%';
+        g('bf').style.width = y + '%';
+        g('vd').textContent = x === 70
+          ? '第一次正好是平均分：没有特别的好运或霉运可以失去，预期不变。'
+          : d === 0
+            ? 'r = 1：成绩全靠实力，没有运气成分，也就没有均值回归。'
+            : d > 0
+              ? '没有人做任何事，预期也会上升 ' + d + ' 分。如果你刚批评过这名学生，很容易以为是批评起了作用。'
+              : '没有人做任何事，预期也会下降 ' + (-d) + ' 分。如果你刚表扬过这名学生，很容易以为是表扬让人骄傲。';
+      };
+      g('x').addEventListener('input', draw);
+      g('r').addEventListener('input', draw);
+      draw();
+    }
+  }
+  </script>
+</article>
+
 <article id="d2026-12-30" data-title="古德哈特定律：分数一路上涨，目标为什么在后退？" data-level="中级" data-summary="指标一旦变成目标，就会逐渐失真；从河内的断尾老鼠、富国银行的假账户，讲到 AI 钻奖励的空子，以及考核该停在哪里。">
   <p class="date">第 3 天 · 2026 年 12 月 30 日 · 难度：中级</p>
   <h1>古德哈特定律：分数一路上涨，目标为什么在后退？</h1>
